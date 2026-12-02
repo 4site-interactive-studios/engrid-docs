@@ -3,7 +3,11 @@ title: Upsells
 description: Learn about the various upsell options available in ENgrid.
 ---
 
-## Donation: Tip Jar
+## Donation: Tip Jar (Deprecated)
+
+{% callout title="Deprecated" type="warning" %}
+Use the Engaging Networks [Fee Cover form field](https://knowledge.engagingnetworks.net/pages/fundraising-processing-fee-cover-option) on new pages. ENgrid works with it: when a donor covers the fee, the amounts ENgrid shows (the Donate button, the upsell suggestion, and the Apple Pay total) include it.
+{% /callout %}
 
 The Processing Fee Checkbox is a Pseudo EN field. Meaning it matches EN's field markup so that it gets styled the same, but it is not an Engaging Networks field. It only looks like one. We then use the interaction with that field to determine.
 

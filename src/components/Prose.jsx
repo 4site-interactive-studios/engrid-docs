@@ -8,6 +8,8 @@ export function Prose({ as: Component = 'div', className, ...props }) {
         'prose prose-slate max-w-none dark:prose-invert dark:text-slate-400',
         // headings
         'prose-headings:scroll-mt-28 prose-headings:font-display prose-headings:font-normal lg:prose-headings:scroll-mt-[8.5rem]',
+        // subheadings: smaller than h2 so the hierarchy is visible
+        'prose-h3:text-lg prose-h3:text-slate-700 dark:prose-h3:text-slate-300',
         // lead
         'prose-lead:text-slate-500 dark:prose-lead:text-slate-400',
         // links
