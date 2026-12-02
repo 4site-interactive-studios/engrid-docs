@@ -6,7 +6,7 @@ description: How ENgrid compares with the Engaging Networks features that do sim
 ENgrid is 4Site's layer on top of Engaging Networks (EN). The tables below show where it does more, where it works differently, and where EN already covers it. ✅ means yes, ❌ means no.
 
 {% callout title="You should know!" %}
-Checked against EN release 6.7.0 (November 2026), on Page Builder pages. ENgrid doesn't run on EN's Smart Pages, which don't allow custom code.
+Checked against EN release 6.7.0 (November 2026), on Page Builder pages.
 {% /callout %}
 
 ## Upsell lightbox
