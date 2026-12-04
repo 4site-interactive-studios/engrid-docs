@@ -109,4 +109,4 @@ ENgrid works on top of these EN features. Keep them on.
 
 ## ENgrid features EN doesn't have
 
-ENgrid includes many features EN has no equivalent for. See the Components list in the menu, or the [Features Overview](/docs/v2/features-overview), for all of them.
+ENgrid includes many features EN has no equivalent for. See them marked with ⭐ on [All components](/docs/v2/components), or browse the [Features Overview](/docs/v2/features-overview).
