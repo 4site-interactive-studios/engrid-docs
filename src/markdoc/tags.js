@@ -1,6 +1,7 @@
 import { Callout } from '@/components/Callout'
 import { Button } from '@/components/Button'
 import { QuickLink, QuickLinks } from '@/components/QuickLinks'
+import { ComponentCard, ComponentGrid } from '@/components/ComponentCards'
 
 const tags = {
   callout: {
@@ -87,6 +88,20 @@ const tags = {
       description: { type: String },
       icon: { type: String },
       href: { type: String },
+    },
+  },
+  'component-grid': {
+    render: ComponentGrid,
+  },
+  'component-card': {
+    selfClosing: true,
+    render: ComponentCard,
+    attributes: {
+      title: { type: String },
+      description: { type: String },
+      href: { type: String },
+      auto: { type: Boolean, default: false },
+      exclusive: { type: Boolean, default: false },
     },
   },
 }

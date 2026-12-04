@@ -273,6 +273,7 @@ export const navigation = [
   {
     title: 'Components',
     links: [
+      { title: 'All components', href: '/docs/v2/components' },
       {
         title: 'A11y',
         href: '/docs/v2/form-field-enhancements#accessibility-a11y'
@@ -479,7 +480,7 @@ export const navigation = [
       },
       {
         title: 'Neverbounce',
-        href: '/docs/v2/form-validation#neverbounce-email-validation',
+        href: '/docs/v2/form-validation#never-bounce-email-validation',
       },
       {
         title: 'OptinLadder',
@@ -591,7 +592,7 @@ export const navigation = [
       },
       {
         title: 'UpsellLightbox',
-        href: '/docs/v2/upsells#donation-upsell-lightbox',
+        href: '/docs/v2/upsells#donation-one-time-upsell-lightbox',
       },
       {
         title: 'UrlParamsToBodyAttrs',
