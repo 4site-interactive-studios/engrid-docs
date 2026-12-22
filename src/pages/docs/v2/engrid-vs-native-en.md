@@ -59,7 +59,7 @@ Smaller differences, split into what ENgrid adds and where the two work differen
 |  | EN | ENgrid |
 | --- | --- | --- |
 | Checks that an email address can receive mail | ❌ [Format only](https://knowledge.engagingnetworks.net/pages/managing-validators) | ✅ With [NeverBounce](/docs/v2/form-validation#never-bounce-email-validation), [FreshAddress](/docs/v2/form-validation#fresh-address-email-validation), or [TidyContact](/docs/v2/tidycontact#tidy-contact-email) |
-| Keeps every form step on one page | ❌ A new page per step | ✅ [Single-page multistep](/docs/v2/single-page-multistep), set up by 4Site |
+| Splits a form into steps on one page, without submitting in between | ❌ All fields on one page, or across several pages. Moving to the next page submits the form | ✅ [Single-page multistep](/docs/v2/single-page-multistep), set up by 4Site |
 | Shows the gift amount on the Donate button | ❌ Gift total in text blocks only | ✅ [Live Variables](/docs/v2/live-variables), also in page text |
 
 ### Different approaches
