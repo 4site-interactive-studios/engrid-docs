@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/router'
 import clsx from 'clsx'
 
+import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { Hero } from '@/components/Hero'
 import { Logo, Logomark } from '@/components/Logo'
 import { MobileNavigation } from '@/components/MobileNavigation'
@@ -646,6 +647,20 @@ export const navigation = [
   }
 ]
 
+const componentsHome = '/docs/v2/components'
+
+// Pages that show a breadcrumb back to the components home: every page linked
+// from the "Components" section above, plus the ones that only have a card on
+// the components home.
+const componentPages = new Set([
+  ...navigation
+    .find((section) => section.title === 'Components')
+    .links.map((link) => link.href.split('#')[0]),
+  '/docs/v2/sticky-nsg',
+  '/docs/v2/sticky-prepopulation',
+])
+componentPages.delete(componentsHome)
+
 function GitHubIcon(props) {
   return (
     <svg aria-hidden="true" viewBox="0 0 16 16" {...props}>
@@ -754,6 +769,7 @@ export function Layout({
 }) {
   let router = useRouter()
   let isHomePage = router.pathname === '/'
+  let isComponentPage = componentPages.has(router.pathname)
   let allLinks = navigation.flatMap((section) => section.links)
   let linkIndex = allLinks.findIndex((link) => link.href === router.pathname)
   let previousPage = linkIndex > -1 ? allLinks[linkIndex - 1] : null
@@ -791,9 +807,15 @@ export function Layout({
         <div className="min-w-0 max-w-2xl flex-auto px-4 py-16 lg:max-w-none lg:pl-8 lg:pr-0 xl:px-16">
           {isMarkdoc ? (
             <article>
+              {isComponentPage && (
+                <Breadcrumbs
+                  items={[{ title: 'All components', href: componentsHome }]}
+                  current={title}
+                />
+              )}
               {(title || section) && (
                 <header className="mb-9 space-y-1">
-                  {section && (
+                  {section && !isComponentPage && (
                     <p className="font-display text-sm font-medium text-sky-500">
                       {section.title}
                     </p>
